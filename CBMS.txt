@@ -1,0 +1,7 @@
+College Bus Management System
+------------------------------
+Developed By:
+1]Nikhil Yashawant
+2]Basavaraj Bastwadi
+3]Anil Magadum
+4]Akashay Harugeri
